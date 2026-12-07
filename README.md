@@ -18,7 +18,7 @@ Le vocabulaire des cinq niveaux couvre la liste de référence, hors variantes e
 
 ## Exercices
 
-Séance du jour, carnet d'erreurs, conjugaison, compréhension de phrases, cartes mémoire à répétition espacée, quiz, course de 60 secondes, mémory, phrases en ordre, grammaire à trous, synonymes, écoute, lecture et examen blanc chronométré.
+Trois jeux à score (Le grand voyage, Pluie de mots, Vrai ou faux), séance du jour, carnet d'erreurs, conjugaison, compréhension de phrases, cartes mémoire à répétition espacée, quiz, course de 60 secondes, mémory, phrases en ordre, grammaire à trous, synonymes, écoute, lecture et examen blanc chronométré.
 
 ## Fonctionnement
 
