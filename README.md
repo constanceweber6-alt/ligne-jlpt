@@ -12,9 +12,9 @@ Plateforme gratuite en français pour apprendre le japonais et réviser le JLPT,
 | N4 | 659 | 169 | 30 | 7 | 9 |
 | N3 | 2012 | 379 | 50 | 7 | 11 |
 | N2 | 1649 | 392 | 50 | 7 | 10 |
-| N1 | 55 | 20 | 10 | 1 | 2 |
+| N1 | 2479 | 804 | 40 | 5 | 7 |
 
-Les niveaux N5 à N2 couvrent leur liste de référence. Le N1 est en cours.
+Le vocabulaire des cinq niveaux couvre la liste de référence, hors variantes et entrées rares. Les kanji N1 sont une sélection des plus courants.
 
 ## Exercices
 
@@ -28,4 +28,4 @@ Pour l'ouvrir en local : télécharger le dépôt et ouvrir `index.html`.
 
 ## Sources
 
-Le JLPT ne publie pas de liste officielle. Les listes de vocabulaire et de kanji du N5 au N2 s'appuient sur des projets libres dérivés de tanos.co.uk, cités dans `CREDITS.txt`. Ce site n'est pas affilié au JLPT.
+Le JLPT ne publie pas de liste officielle. Les listes de vocabulaire et de kanji s'appuient sur des projets libres dérivés de tanos.co.uk, cités dans `CREDITS.txt`. Ce site n'est pas affilié au JLPT.
