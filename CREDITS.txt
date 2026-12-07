@@ -1,4 +1,4 @@
-Les listes de vocabulaire et de kanji N5, N4 et N3 s'appuient sur les projets suivants, sous licence MIT.
+Les listes de vocabulaire et de kanji du N5 au N2 s'appuient sur les projets suivants, sous licence MIT.
 
 open-anki-jlpt-decks, https://github.com/jamsinclair/open-anki-jlpt-decks
 
